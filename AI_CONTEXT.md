@@ -1,3 +1,7 @@
+---
+description: "csharp-closed-template の AI 向けコンテキスト（参照順序、プロジェクト概要、運用ルール）。このリポジトリで作業する前に全文読む。"
+---
+
 # AI_CONTEXT.md
 
 このファイルは Claude Code・GitHub Copilot など AI ツールがセッション開始時に参照する唯一のコンテキストファイルです。
@@ -10,8 +14,7 @@ AI はセッション開始時に以下の順序でドキュメントを参照�
 2. **README-jp.md**（概要・セットアップ）
 3. **DEVELOPING.md**（ビルド・実装規約）— 詳細が必要な場合のみ
 4. **docs/architecture.md**（モジュール・コンポーネント構造）— 詳細が必要な場合のみ
-5. **docs/file-map.md**（ファイルレベルの依存関係）— 詳細が必要な場合のみ
-6. **docs/specification.md**（機能仕様・データフロー）— 詳細が必要な場合のみ
+5. **docs/specification.md**（機能仕様・データフロー）— 詳細が必要な場合のみ
 
 ---
 

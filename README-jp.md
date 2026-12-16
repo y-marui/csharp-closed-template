@@ -117,7 +117,7 @@ pre-commit run --all-files
 │   └── MyApp.Core/                # UI 非依存のロジック・設定
 ├── tests/MyApp.Core.Tests/        # xUnit v3
 ├── installer/                     # WiX 6（MSI。.slnx には含めない）
-└── docs/                          # architecture・file-map・specification・ui-design
+└── docs/                          # architecture・specification・ui-design
 ```
 
 詳細な方針は [docs/dev-charter/topics/csharp/CSHARP_DEV_ENV.md](docs/dev-charter/topics/csharp/CSHARP_DEV_ENV.md) を参照。

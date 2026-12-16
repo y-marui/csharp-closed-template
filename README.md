@@ -116,7 +116,7 @@ pre-commit run --all-files
 │   └── MyApp.Core/                # UI-free logic and settings
 ├── tests/MyApp.Core.Tests/        # xUnit v3
 ├── installer/                     # WiX 6 (MSI; not part of the .slnx)
-└── docs/                          # architecture, file-map, specification, ui-design
+└── docs/                          # architecture, specification, ui-design
 ```
 
 See [docs/dev-charter/topics/csharp/CSHARP_DEV_ENV.md](docs/dev-charter/topics/csharp/CSHARP_DEV_ENV.md) for the full policy.
